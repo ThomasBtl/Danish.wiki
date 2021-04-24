@@ -1,11 +1,11 @@
 ### Card Object
-`
+``
     {
         "uid": 123,
         "color": "diamond",
         "number": 13
     }
-`
+``
 
 ### Game State
 `
