@@ -1,14 +1,14 @@
 ### Card Object
-``
+```JSON
     {
         "uid": 123,
         "color": "diamond",
         "number": 13
     }
-``
+```
 
 ### Game State
-`
+```JSON
     {
         "gameID": 123456789,
         "playerID": 123456789,
@@ -44,10 +44,10 @@
         "topCard": {/*CardObject*/},
         "amountOfCardsLeft": 123456,
     }
-`
+```
 
 ### Action
-`
+```JSON
     {
         "gameID": 123456789,
         "playerID": 123456789,
@@ -55,4 +55,4 @@
         "cardID": 123456789, // optional
         "attackedPlayerID": 123456789,
     }
-`
+```
