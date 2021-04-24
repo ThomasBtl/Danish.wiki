@@ -1,5 +1,5 @@
 ### Card Object
-```JSON
+```JSONC
     {
         "uid": 123,
         "color": "diamond",
@@ -8,7 +8,7 @@
 ```
 
 ### Game State
-```JSON
+```JSONC
     {
         "gameID": 123456789,
         "playerID": 123456789,
@@ -47,7 +47,7 @@
 ```
 
 ### Action
-```JSON
+```JSONC
     {
         "gameID": 123456789,
         "playerID": 123456789,
