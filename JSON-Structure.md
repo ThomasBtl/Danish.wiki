@@ -8,6 +8,7 @@
 `
 
 ### Game State
+`
 {
     "gameID": 123456789,
     "playerID": 123456789,
@@ -43,8 +44,10 @@
     "topCard": {/*CardObject*/},
     "amountOfCardsLeft": 123456,
 }
+`
 
 ### Action
+`
 {
     "gameID": 123456789,
     "playerID": 123456789,
@@ -52,5 +55,4 @@
     "cardID": 123456789, // optional
     "attackedPlayerID": 123456789,
 }
-
-
+`
